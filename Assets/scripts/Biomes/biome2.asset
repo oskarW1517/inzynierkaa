@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cede285c814650140803736630ef3d59, type: 3}
+  m_Name: biome2
+  m_EditorClassIdentifier: 
+  gravel: {fileID: 11400000, guid: f29be065ed59a61409c80d64489b1376, type: 2}
+  dirt: {fileID: 11400000, guid: 3ca444815160bcc44a9fe56ee18c906c, type: 2}
+  stone: {fileID: 11400000, guid: bf8de453f02ba774f8a53361e0b1e85b, type: 2}
+  coal: {fileID: 11400000, guid: bccba8456700324439fab8d1d5d7f3e8, type: 2}
+  iron: {fileID: 11400000, guid: d39c60339e980984e88d9e4b8baba832, type: 2}
+  brownIron: {fileID: 11400000, guid: 3af19d91348397d439d17ab4d79bb6fe, type: 2}
+  silver: {fileID: 11400000, guid: 9605d827c66dc60468299035e048d3a0, type: 2}
+  gold: {fileID: 11400000, guid: 92e063235f690424a86696aef8fcce97, type: 2}
+  emerald: {fileID: 11400000, guid: 455a2497c08cd054daa6b1c248c443e1, type: 2}
+  ruby: {fileID: 11400000, guid: 1e9c12eaf7151ef4593f356422c4666d, type: 2}
+  diamond: {fileID: 11400000, guid: 96cbb5908870b0c4cb9d65db7cba9305, type: 2}

@@ -1,0 +1,55 @@
+﻿# Unity generated
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]serSettings/
+[Mm]emoryCaptures/
+sysinfo.txt
+
+# IDE / regenerated project files
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+.vs/
+.vscode/
+.idea/
+.gradle/
+ExportedObj/
+.consulo/
+*.DotSettings
+
+# OS
+.DS_Store
+Thumbs.db
+Thumbs.db.meta
+
+# Builds
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# Project-specific: placeholder art ripped from a commercial game,
+# kept local only and never published
+Assets/RandomAssets*
+
+.vsconfig
+

@@ -54,6 +54,7 @@ Assets/RandomAssets*
 # Third-party art: Kenney voxel pack (CC0). Kept locally so the game
 # runs, but not committed - grab it from kenney.nl/assets/voxel-pack
 Assets/kenney_voxel-pack/
+Assets/kenney_voxel-pack.meta
 
 .vsconfig
 

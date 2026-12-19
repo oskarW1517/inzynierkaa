@@ -63,4 +63,4 @@ eq.png, work.png, cave_map_texture_100x100.png.
 
 MIT (see LICENSE).
 
-This game started as my engineering thesis at Wrocław University of Science and Technology: "Projekt gry na silniku Unity" (a game project built on the Unity engine), supervisor: dr inż. Maciej Pawłowski. The thesis covers the design and implementation - procedural terrain generation, vehicle physics, the ore economy and the UI - and this repository is its working code.
+This game started as my engineering thesis at Wrocław University of Science and Technology: "Projekt gry na silniku Unity" (a game project built on the Unity engine). The thesis covers the design and implementation - procedural terrain generation, vehicle physics, the ore economy and the UI - and this repository is its working code.

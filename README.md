@@ -1,4 +1,4 @@
-﻿# Dig & Collect - 2D mining game (Unity, C#)
+# Dig & Collect - 2D mining game (Unity, C#)
 
 A Motherload-inspired 2D mining game. You pilot a digging vehicle, drill
 through procedurally generated terrain, collect ores, sell them at the
@@ -33,10 +33,12 @@ surface and upgrade your rig to reach deeper, richer layers.
 
 ## Assets
 
-Terrain and voxel art from the Kenney voxel pack (CC0). Placeholder art
-that was ripped from a commercial game for private testing is kept out
-of the repository (see `.gitignore`) and will be replaced before any
-release.
+Terrain and voxel art comes from the [Kenney voxel pack](https://kenney.nl/assets/voxel-pack)
+(CC0). The pack is not committed to this repository - download it for
+free and place it at `Assets/kenney_voxel-pack/` to run the game with
+textures. Placeholder art that was ripped from a commercial game for
+private testing is kept out of the repository (see `.gitignore`) and
+will be replaced before any release.
 
 ## Status
 

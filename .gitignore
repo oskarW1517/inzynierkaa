@@ -1,4 +1,4 @@
-﻿# Unity generated
+# Unity generated
 [Ll]ibrary/
 [Tt]emp/
 [Oo]bj/
@@ -50,6 +50,10 @@ Thumbs.db.meta
 # Project-specific: placeholder art ripped from a commercial game,
 # kept local only and never published
 Assets/RandomAssets*
+
+# Third-party art: Kenney voxel pack (CC0). Kept locally so the game
+# runs, but not committed - grab it from kenney.nl/assets/voxel-pack
+Assets/kenney_voxel-pack/
 
 .vsconfig
 
